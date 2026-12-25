@@ -62,3 +62,22 @@ Acros 用黑白 +2/—/+1；DRO 关或 Lv1；曝光比默认低 0.3–0.7 EV 更
    相机取景左滑打开滤镜抽屉 → SD 图标导入 → 选滤镜实拍验证。
 4. 恢复方法告知用户：拔卡开机为原厂；SD 根目录空文件 `ZVP_OFF` 禁用、
    `ZVP_UNINSTALL` 下次开机卸载。
+
+## 原厂适配版 v2（2026-12-25）
+
+更接近富士原厂的路线：用 abpy/FujifilmCameraProfiles 的 cube LUT
+（源自 Adobe 为富士 X-Trans IV 做的 camera-matching 配置，含 Provia /
+Velvia / Astia / Classic Chrome / Classic Negative / Pro Neg Hi/Std /
+Eterna / Nostalgic Neg / Reala Ace / Bleach Bypass 共 11 款，无 Acros，
+Acros 沿用 v1 自研）。
+
+- 适配脚本：`~/workspace/fuji-zve10/adapt_fuji_original.py`
+  源 LUT 期望 linear-contrast 输入、输出 sRGB；索尼 JPEG 是带影调曲线
+  的 sRGB，直接套会双重对比。适配 = 输入先做 x^1.35 压平影调，
+  再三线性采样源 LUT，重采样为 33 点 .cube（`cubes_v2/`），
+  然后照常训练打包（`looks_v2/` → `Fuji_Original_Adapted.zplook`）。
+- 版权：源仓库无 LICENSE，派生 LUT 只供个人使用，
+  **不要把 cubes_v2 / looks_v2 / zplook 推到公开 GitHub**；
+  公开仓库只放适配脚本与说明，让使用者自行下载源 LUT。
+- 仍不是富士官方数据，是 Adobe camera-matching 的近似；
+  对外说明时讲清来源与个人使用限制。

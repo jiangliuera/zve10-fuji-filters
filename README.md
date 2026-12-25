@@ -85,3 +85,14 @@ python3 tools/pack_zplook.py bundle filters/manifest.json \
 - 仅针对一代 ZV-E10；二代请用官方 Creative Look 与用户 LUT。
 - 开发与安装分离：是否安装到相机由使用者决定。
 - 社区插件为非官方实验性软件，安装前备份设置，风险自担。
+
+## 原厂适配版 v2
+
+更接近富士原厂的路线：使用源自 Adobe camera-matching 配置的富士
+胶片模拟 LUT（abpy/FujifilmCameraProfiles，X-Trans IV），经
+`src/adapt_fuji_original.py` 适配索尼 sRGB JPEG 输入
+（x^1.35 影调压平 + 三线性重采样为 33 点 .cube），再训练打包为
+`.zplook` 导入 ZVE10-Plugin。
+
+源 LUT 无开源许可证，本仓库不分发派生 LUT；请自行从源仓库下载
+`cube lut/*_sRGB.cube`，运行适配脚本生成，个人使用。
