@@ -1,0 +1,14 @@
+[
+  {"id": "fuji2-provia", "name": "Provia", "short": "PROV", "json": "looks/provia.json"},
+  {"id": "fuji2-velvia", "name": "Velvia", "short": "VELV", "json": "looks/velvia.json"},
+  {"id": "fuji2-astia", "name": "Astia", "short": "ASTI", "json": "looks/astia.json"},
+  {"id": "fuji2-cc", "name": "Classic Chrome", "short": "CC", "json": "looks/classic_chrome.json"},
+  {"id": "fuji2-cn", "name": "Classic Negative", "short": "CN", "json": "looks/classic_negative.json"},
+  {"id": "fuji2-pnhi", "name": "Pro Neg Hi", "short": "PNHi", "json": "looks/pro_neg_hi.json"},
+  {"id": "fuji2-pnstd", "name": "Pro Neg Std", "short": "PNSt", "json": "looks/pro_neg_std.json"},
+  {"id": "fuji2-eterna", "name": "Eterna", "short": "ETER", "json": "looks/eterna.json"},
+  {"id": "fuji2-nn", "name": "Nostalgic Neg", "short": "NN", "json": "looks/nostalgic_negative.json"},
+  {"id": "fuji2-reala", "name": "Reala Ace", "short": "REAL", "json": "looks/reala_ace.json"},
+  {"id": "fuji2-bleach", "name": "Bleach Bypass", "short": "BLCH", "json": "looks/bleach_bypass.json"},
+  {"id": "fuji2-acros", "name": "Acros", "short": "ACRO", "json": "looks/acros.json"}
+]

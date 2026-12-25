@@ -1,0 +1,5 @@
+name: "zve10_fuji_filters"
+title: "Sony ZV-E10 富士胶片滤镜"
+description: "为第一代 Sony ZV-E10 开发富士胶片模拟滤镜：生成 .cube LUT、训练打包 .zplook 相机滤镜包、给出机内参数配方；安装到相机前必须先问用户。"
+category: "Work and knowledge"
+include_in_prompt: true
